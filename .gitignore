@@ -1,0 +1,14 @@
+# Tüm node_modules klasörlerini yok say
+**/node_modules
+
+# Vite/React build çıktılarını yok say
+**/dist
+**/build
+
+# Log dosyaları
+*.log
+npm-debug.log*
+
+# Çevre değişkeni dosyaları (Gizli kalmalı)
+.env
+.env.*
